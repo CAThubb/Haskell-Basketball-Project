@@ -1,0 +1,3 @@
+Team {name="Boston_Celtics", country="USA", teamRating=500}
+Team {name="Golden_State_Warriors", country="USA", teamRating=600}
+Team {name="Los_Angeles_Lakers", country="USA", teamRating=800}

@@ -1,0 +1,12 @@
+Competition {teamName = "Boston_Celtics", games = 1, wins = 1, losses = 0, points = 30}
+Competition {teamName = "Golden_State_Warriors", games = 0, wins = 0, losses = 0, points = 0}
+Competition {teamName = "Los_Angeles_Lakers", games = 0, wins = 0, losses = 0, points = 0}
+Competition {teamName = "Boston_Celtics", games = 1, wins = 1, losses = 0, points = 30}
+Competition {teamName = "Golden_State_Warriors", games = 0, wins = 0, losses = 0, points = 0}
+Competition {teamName = "Los_Angeles_Lakers", games = 0, wins = 0, losses = 0, points = 0}
+Competition {teamName = "Boston_Celtics", games = 1, wins = 1, losses = 0, points = 30}
+Competition {teamName = "Golden_State_Warriors", games = 0, wins = 0, losses = 0, points = 0}
+Competition {teamName = "Los_Angeles_Lakers", games = 0, wins = 0, losses = 0, points = 0}
+Competition {teamName = "Boston_Celtics", games = 0, wins = 0, losses = 0, points = 0}
+Competition {teamName = "Golden_State_Warriors", games = 1, wins = 0, losses = 1, points = 0}
+Competition {teamName = "Los_Angeles_Lakers", games = 0, wins = 0, losses = 0, points = 0}
